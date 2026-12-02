@@ -1,0 +1,48 @@
+﻿type,value,source,articlename
+domain,gta6cloud.nexus,Google TI,Fake GTA VI Streaming Client Delivers Rust Infostealer Targeting Passwords and Crypto Wallets.csv
+domain,multi-tools.co,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_md5,048943b35bed39a1d783f6a436fca290,Threatview,Threatview
+hash_md5,547f1d276cd76d8cb9c9930a68b73b84,Threatview,Threatview
+hash_md5,a24a15eede942c46f37ea3461ef7215e,Threatview,Threatview
+hash_md5,a807ef286890f45413a7a13f70948633,Threatview,Threatview
+hash_md5,edbf33037aeeb0c8a84153102fedd02e,Threatview,Threatview
+hash_md5,f19b7d233bbca312d480404cf180c09b,Threatview,Threatview
+hash_sha256,00736634c6e737e8931b9fcc0eabbb59a73a64509b6ae6a65f97815a3e7d5aec,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,0f70e03acbd0e5ec17f65e699cd3440f0965bff76bfb8ac00197b59af828ee1c,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,133a8cae97bafdae64df39f0c62d6232d2f59d92a2a044c1141d3c428388bf14,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,1b5b597fd508b1d4d721dbb1ce4fafabd5541e43ed8fa07188886803b8b0f3c7,Threatview,Threatview
+hash_sha256,2d76a394696a3c41669648c9ff7e45476a89b57a49008e493db104bc6019b936,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,2ebf05d82c9aebab14d3716cad0f92bfc7d2d67e6cd703016589c8c616f62a1f,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,31024a68586788618b3ecb2911a22e222c40df28146cae721639c360c4cead40,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,33541d675c5c02d21bd757deace8dfdbfbac01d772a66b77f335f7728a8acf54,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,36196289d2692898f0f157a673d09c71bec794f1b091652b1be128c87037d148,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,382d52ccbcb2d7134c48c4577b6ab4f4c402a90da7346af146819e86770942b4,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,4132742ba3cfff497762e577352e0db09e1411979e2802466c4dcd535984c9bc,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,43703be08c1374d08d5db2808f1bb2e24d8b5602f09beb3d044f500522d65b44,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,54a41faa320104b10c717932d0d616a419730f8a98f143bc84a6fd623e6b9abf,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,569c8116625f63bc45cab66804c901752aec4146387e9028519ac859db172195,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,5dbe701f0c8797aa413f8a3614c3f67d0358bc7164f7d42955f45a20839299c5,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,79459a688d7f76ffa56109a5b7c5839b344a25456aa3aa4919016844c516fba9,Threatview,Threatview
+hash_sha256,823d9e0d1086a5894e126dbff272259731208bd17dc47a0753849ee98818339e,Google TI,Actor of Unknown Motivations Deploys LONGROAD Node.js Stager via Social Engineering and Trojanized Software.csv
+hash_sha256,8339f94c1150c7785d4e553b87b44259deb22c11875b66cc2e0ae359ef4a9e34,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,867023a7a1c9c0304875210f230ed7337f714479fce629e0f49f6b4d40c64425,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,8ac17016a4633150a2ec6e1fac3e39841559b8e69e3d4550d16bc24daa9ee798,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,8ade481e2e549a6e34670bff897699c272c2224044e41cf97fe93558926849a2,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,8d788342a67c5692640e0401f7eb84bbecfdde57780dcdd73b0da4404877dbc6,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,9a424b949846eb5a4a351a0ba7986661c30d8e285f8741c8ae97843d53008af6,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,9bfc5bc539ab0b9ac055f73b8b02cbecf7ee3ad2a336053868e0607f2fe5dc62,Threatview,Threatview
+hash_sha256,a8894654bbf47af45fb95b20b941a24ef8550a244e7aa69c7ace8f876479f51e,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,abaea11cdb948bd0438b60ffacba4fe10d1dff74c260393e5050ba7933c7b1a2,Threatview,Threatview
+hash_sha256,b3ff5fac0341e82644e1024d2510543b2edaa0d97be584473a825b6cc703eb20,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,bd2d224170ccdb7aa3fa5b9d440075f3cd6e65d7e8bce1b5b682a655f9adcf6b,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,c357d11f8c1861e4e4fbe6ec6b47b672de581d9ba8df0960015b233912e38f57,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,c80dffa440e45f4d511b5a9d1b51faa77b3a4adf9e0daeea2c5f56405601ff23,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,c8a5ae207de3d233abbcf17d818af32fabf0f3fe5fac8811aa6fc5a1fb297dd8,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,c9c54b6f4224422936a3cf51fac6c61851be3b4e478330d0fb0119fb405ef00c,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,ce5c2778357db0434d243110f6bf81b5ced4aff43127b182e42a97c3b5b69a82,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,d90c58c203fdb262718d8f00f5b5af9a2e16cfbf75e2f07e3fa489c3c0f75c51,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,ebce699011a9ce3734c8b20c3b847e27be6588d8ffcce1cf0e0605a8ae05a4e5,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+hash_sha256,fe9406923a385a7b2ab40382c0b1cb535787031f121ae5832c4318a3e2f7a8c7,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+ip_address,143.244.60.193,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+ip_address,76.13.253.40,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
+url,https://multi-tools.co/thankyou.html,Google TI,Unknown Threat Actor Leverages Malvertising and Trojanized Installers to Deploy DARKBROOK Malware and Harvest Browser Data.csv
